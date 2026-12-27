@@ -6,7 +6,7 @@ A smart marketplace platform that enables users to **buy, rent, or exchange prod
 
 ## 🚀 Demo (Screenshots)
 
-🔗 [https://drive.google.com/drive/folders/13t5rKCWWb5APM5JtLn1weNdKe9kyWBnt?usp=drive_link#](https://drive.google.com/drive/folders/13t5rKCWWb5APM5JtLn1weNdKe9kyWBnt?usp=drive_link#)
+🔗 [https://chat-brokerr.vercel.app](https://chat-brokerr.vercel.app)
 
 ## 💻 Source Code
 
